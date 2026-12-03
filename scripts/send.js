@@ -63,7 +63,8 @@ export default function send() {
       let message = `${pred}, probability: ${percent}%`;
 
       if (pred === "other") {
-        message = "It's not a banana!";
+        message =
+          "No banana detected. Please upload a clear photo of a real banana.";
       }
 
       lastRequest.name = image.name;
